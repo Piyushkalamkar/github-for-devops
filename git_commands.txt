@@ -1,0 +1,19 @@
+  Id CommandLine
+  -- -----------
+
+
+   8 git init
+   9 ls
+  13 git add testing.py
+  14 git status
+  15 git rm --cached testing.py
+  16 git status
+  17 git add .
+  18 git status
+  19 git commit -m "added testing file"
+  20 git status
+  21 rm testing.py
+  22 ls
+  23 git status
+  24 git restore testing.py
+
