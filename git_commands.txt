@@ -17,3 +17,22 @@
   23 git status
   24 git restore testing.py
 
+
+2 git status
+   3 git add git_commands.txt
+   4 git status
+   5 git commit -m "added git commands"
+   6 git status
+   7 clear
+   8 git remote add origin https://github.com/Piyushkalamkar/github...
+   9 git remote -v
+  10 git push origin master
+  11 git push origin master
+  12 clear
+  13 git remote -v
+  14 git remote set-url origin https://ghp_FNWF9iCXbGjt6VgRnsSh9eTN...
+  15 git remote -v
+  16 git push origin master
+  17 clear
+  18 git remote -v
+  19 clear
